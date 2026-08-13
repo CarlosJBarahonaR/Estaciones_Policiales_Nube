@@ -37,11 +37,7 @@ def buscar_estaciones():
 
         return jsonify(
             {
-                "consulta": {
-                    "lat": lat,
-                    "lon": lon,
-                    "limite": limite,
-                },
+                "consulta": {"lat": lat, "lon": lon, "limite": limite},
                 "cantidad": len(estaciones),
                 "estaciones": estaciones,
             }

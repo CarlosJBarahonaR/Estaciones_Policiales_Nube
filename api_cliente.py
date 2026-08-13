@@ -10,11 +10,7 @@ def consultar_estaciones(api_url, lat, lon, limite=3, timeout=15):
 
     respuesta = requests.get(
         url,
-        params={
-            "lat": lat,
-            "lon": lon,
-            "limite": limite,
-        },
+        params={"lat": lat, "lon": lon, "limite": limite},
         timeout=timeout,
     )
 
