@@ -1,0 +1,5 @@
+streamlit
+Flask
+gunicorn
+requests
+pandas
